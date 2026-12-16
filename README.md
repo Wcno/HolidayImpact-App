@@ -1,5 +1,8 @@
 # HolidayImpact App
 
+**App en producción:** https://main.d11z1gkifu73t7.amplifyapp.com
+· **Repositorio:** https://github.com/Wcno/HolidayImpact-App
+
 Aplicación que consume datos públicos de feriados de múltiples países
 ([Nager.Date API](https://date.nager.at), gratuita y sin API key), los enriquece
 con métricas, y los expone mediante una app web interactiva.
@@ -57,5 +60,6 @@ amplify.yml # Build spec de Amplify (monorepo, appRoot: frontend)
 ## Despliegue
 
 - **Frontend**: automático desde GitHub vía AWS Amplify en cada push a `main`.
+  Publicado en https://main.d11z1gkifu73t7.amplifyapp.com
 - **Backend**: ya aprovisionado en AWS (DynamoDB, layer, 4 Lambdas, API Gateway).
   Ver [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) para los detalles.
