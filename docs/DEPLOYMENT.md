@@ -73,6 +73,8 @@ curl "$API/dashboard?country=PA&year=2026"
 El frontend se hostea en Amplify conectado al repo de GitHub. **Cada push a
 `main` dispara un build y despliegue automático.** No se usa deploy manual.
 
+URL pública: https://main.d11z1gkifu73t7.amplifyapp.com
+
 Configuración que debe existir en la app de Amplify (ya aprovisionada):
 
 - **Repositorio conectado** a `github.com/Wcno/HolidayImpact-App`, rama `main`,
