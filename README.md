@@ -1,7 +1,6 @@
 # HolidayImpact App
 
 **App en producción:** https://main.d11z1gkifu73t7.amplifyapp.com
-· **Repositorio:** https://github.com/Wcno/HolidayImpact-App
 
 Aplicación que consume datos públicos de feriados de múltiples países
 ([Nager.Date API](https://date.nager.at), gratuita y sin API key), los enriquece
